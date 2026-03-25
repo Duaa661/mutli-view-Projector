@@ -1,0 +1,10 @@
+.infinite-scroll {
+  height: 400px;
+  overflow-y: auto;
+}
+.row {
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  border-bottom: 1px solid #eee;
+}
