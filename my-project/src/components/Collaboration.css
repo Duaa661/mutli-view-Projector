@@ -1,0 +1,47 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.task-card {
+  padding: 16px;
+  border-radius: 12px;
+  background: #1f2937;
+  color: white;
+  position: relative;
+  min-height: 100px;
+  transition: all 0.3s ease;
+}
+
+.avatar-container {
+  display: flex;
+  margin-top: 10px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -8px;
+  font-size: 12px;
+  border: 2px solid #1f2937;
+
+  /* 🔥 Animation */
+  transform: scale(0);
+  animation: pop 0.3s forwards;
+}
+
+.avatar.extra {
+  background: gray;
+}
+
+@keyframes pop {
+  to {
+    transform: scale(1);
+  }
+}

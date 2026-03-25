@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Topbar from '../components/Topbar';
-import TaskComponent from '../components/TaskComponent';
+import TaskComponent from '../components/TaskCard';
+import "../components/Collaboration.css"
 
 type Task = {
   id: string;
@@ -29,7 +30,7 @@ const initialUsers: User[] = [
 
 
 const LiveCollaboration = () => {
-    const [Users, setUsers] = useState<User[]>(initialUsers);
+    const [users, setUsers] = useState<User[]>(initialUsers);
     // Simulation
     useEffect(() => {
         const interval = setInterval(() => {
@@ -49,7 +50,7 @@ const LiveCollaboration = () => {
     return () => clearInterval(interval);
     },[])
   return (
-    <div style={{"padding:20px"}}>
+        <div style={{ padding: "20px" }}>
           <Topbar users={users} />
           <div className="board">
         {initialTasks.map(task => (
