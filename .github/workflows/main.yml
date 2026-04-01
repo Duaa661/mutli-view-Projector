@@ -1,0 +1,22 @@
+name: My-Backend-Workflow
+on: push
+jobs:
+    my-first-job:
+        runs-on: ubuntu-latest
+        steps:
+             - name: List all files
+               run: ls -a
+             - name: Show RAM
+               run: free -h
+             - name: Show Disk Space
+               run: df -h
+             - name: Show CPU Info
+               run: lscpu
+             - name: Print Working Directory
+               run: pwd
+             - name: Create JS file
+               run:  echo 'console.log("Hello Eorld!");' > index.js
+             - name: List all files
+               run: ls -a
+             - name: Run Node.js File
+               run: node index.js
